@@ -1,0 +1,20 @@
+## .NET / C# 构建产物
+bin/
+obj/
+dist/
+
+## 用户/IDE 配置
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+
+## 编辑器临时文件
+*.swp
+*~
+
+## 操作系统
+.DS_Store
+Thumbs.db
